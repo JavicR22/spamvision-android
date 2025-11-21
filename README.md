@@ -62,7 +62,7 @@ Los mensajes SMS fraudulentos están en aumento, engañando a usuarios con ofert
 - **Android Studio**: Arctic Fox o superior
 - **JDK**: 11 o superior
 - **Android SDK**: API Level 24 (Android 7.0) o superior
-- **Backend API**: [spamvision-api](https://github.com/tu-usuario/spamvision-api) ejecutándose
+- **Backend API**: [spamvision-api](https://github.com/JavicR22/spamvision-api) ejecutándose
 
 ### Pasos de Instalación
 
